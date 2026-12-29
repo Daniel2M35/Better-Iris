@@ -37,7 +37,7 @@ repositories {
 }
 
 base {
-    archivesName.set("iris-fabric")
+    archivesName.set("Better-Iris-fabric")
 }
 
 dependencies {

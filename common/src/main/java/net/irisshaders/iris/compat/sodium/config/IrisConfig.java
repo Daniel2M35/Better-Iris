@@ -36,7 +36,7 @@ public class IrisConfig implements ConfigEntryPoint {
 	@Override
 	public void registerConfigLate(ConfigBuilder builder) {
 
-		var modOptions = builder.registerOwnModOptions().setName("Iris").setIcon(MONO)
+		var modOptions = builder.registerOwnModOptions().setName("Better Iris").setIcon(MONO)
 			.setColorTheme(builder.createColorTheme().setBaseThemeRGB(0xFFf556e2)).setVersion(Iris.getVersionSimple()).addPage(
 				builder.createExternalPage().setName(Component.translatable("options.iris.shaderPackSelection.title"))
 					.setScreenConsumer(i -> Minecraft.getInstance().gui.setScreen(new ShaderPackScreen(i))));
