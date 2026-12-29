@@ -19,14 +19,14 @@ Iris is a modern shaders mod for Minecraft intended to be compatible with existi
 [[dependencies.iris]]
 modId = "minecraft"
 type = "required"
-versionRange = "[1.21.3,)"
+versionRange = "[26.4.1,)"
 ordering = "NONE"
 side = "CLIENT"
 
 [[dependencies.iris]]
 modId = "neoforge"
 type = "required"
-versionRange = "[21.3.9-beta,)"
+versionRange = "[26.4.1,)"
 ordering = "NONE"
 side = "CLIENT"
 
@@ -56,6 +56,14 @@ modId = "embeddium"
 type = "incompatible"
 reason = "Iris and Embeddium cannot be used together. Please use Sodium 0.6 instead."
 versionRange = "[0.0.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.iris]]
+modId = "distanthorizons"
+type = "incompatible"
+reason = "This version of Iris requires Distant Horizons 3.5.0 or newer."
+versionRange = "(,3.5.0)"
 ordering = "NONE"
 side = "CLIENT"
 
